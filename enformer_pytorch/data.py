@@ -112,6 +112,8 @@ class FastaInterval():
         chromosome = self.seqs[chr_name]
         chromosome_length = len(chromosome)
 
+        rand_shift = 0
+
         if exists(self.shift_augs):
             min_shift, max_shift = self.shift_augs
             max_shift += 1
